@@ -139,6 +139,8 @@ cd redrecon
 ### 2️⃣ Install Requirements
 
 ```bash
+python -m venv venv
+source venv/bin/activate
 pip install -r requirements.txt
 ```
 
